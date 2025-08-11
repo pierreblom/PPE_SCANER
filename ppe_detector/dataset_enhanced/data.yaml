@@ -1,0 +1,11 @@
+# Enhanced PPE Dataset (merged from multiple sources)
+names:
+- hard_hat
+- safety_vest  
+- safety_glasses
+- person
+nc: 4
+path: /Users/pierre/Johan Nl PPE/ppe_detector/dataset_enhanced
+test: images/test
+train: images/train
+val: images/val
